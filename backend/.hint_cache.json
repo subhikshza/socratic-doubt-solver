@@ -47,5 +47,26 @@
     "guard_fired": false,
     "guard_reason": "",
     "attempts": 1
+  },
+  "74fa6204a63b5346": {
+    "hint": "Hey there! You've got a great start with those loops. \n\nTake a close look at how your two loop variables, `i` and `j`, interact. What happens in your code if they both end up pointing to the exact same index during the search?",
+    "level": 1,
+    "guard_fired": false,
+    "guard_reason": "",
+    "attempts": 1
+  },
+  "ccfd9747bfe3ac8d": {
+    "hint": "Hey! Good start, but those nested loops will get slow. Also, watch out: your code can actually use the exact same element twice if `i` and `j` are the same index!\n\nTo speed this up, you need a way to **remember the numbers you've already seen** as you walk through the list. Think about how you can trade a little memory to keep a record of past numbers. That way, you can instantly check if you've already passed the \"partner\" number you need. \n\nHow could we store those?",
+    "level": 2,
+    "guard_fired": false,
+    "guard_reason": "",
+    "attempts": 1
+  },
+  "3fb9ce2003c41a82": {
+    "hint": "Hey! Your nested loops work but can be slow and might reuse the same index. We can solve this in one pass using a **hash map** (a Python dictionary). Here\u2019s the plan:\n\n1. Create an empty dictionary to store numbers and indices.\n2. Loop through the list, getting each number and its index.\n3. Calculate the difference between the target and the current number.\n4. If that difference is in your dictionary, return its index and the current index.\n5. Otherwise, save the current number and index in the dictionary.",
+    "level": 3,
+    "guard_fired": false,
+    "guard_reason": "",
+    "attempts": 1
   }
 }
