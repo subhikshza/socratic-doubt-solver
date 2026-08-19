@@ -1,0 +1,37 @@
+{
+  "e7756e59ba252958": {
+    "hint": "Hey there! You're off to a great start with those nested loops. \n\nTake a close look at your loop variables `i` and `j`\u2014what happens when they both end up pointing to the exact same index in your list?",
+    "level": 1,
+    "guard_fired": false,
+    "guard_reason": "",
+    "attempts": 1
+  },
+  "339e844077166fb8": {
+    "hint": "Hey! Your code works, but scanning the list over and over with that inner loop gets really slow for big inputs. \n\nTo speed this up, you need a way to **remember the numbers you've already seen** as you walk through the list. If you can store those past numbers and look them up instantly, you won't need that second loop at all.\n\nWhat tool could help you keep track of things you've already visited?",
+    "level": 2,
+    "guard_fired": false,
+    "guard_reason": "",
+    "attempts": 1
+  },
+  "56e1c09d6e9852a4": {
+    "hint": "Hey there! Your current approach works, but we can make it much faster. Let\u2019s use a **hash map** (a Python dictionary) to do this in one pass. Here is your plan:\n\n1. Initialize an empty dictionary to store seen numbers and their indices.\n2. Loop through your list of numbers.\n3. For each number, calculate the complement (target minus the current number).\n4. Check if that complement is already in your dictionary. If so, you found the pair! Return their indices.\n5. Otherwise, save the current number and its index in the dictionary.",
+    "level": 3,
+    "guard_fired": false,
+    "guard_reason": "",
+    "attempts": 1
+  },
+  "b32d314aa2187688": {
+    "hint": "Hey! You've got a really clean start here. \n\nTake a close look at your `else` block: what happens to your `count` if the input starts with a closing bracket like `\")\"`, or if the string contains other types of brackets like `\"]\"`?",
+    "level": 1,
+    "guard_fired": false,
+    "guard_reason": "",
+    "attempts": 1
+  },
+  "97f8646f9ddade39": {
+    "hint": "Hey there! You've got a great, clean start to your loop. \n\nTake a close look at how you're updating `best` inside that loop. What happens to that running sum if your list contains negative numbers, especially if a negative number is followed by a much larger positive one?",
+    "level": 1,
+    "guard_fired": false,
+    "guard_reason": "",
+    "attempts": 1
+  }
+}
