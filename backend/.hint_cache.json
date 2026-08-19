@@ -33,5 +33,19 @@
     "guard_fired": false,
     "guard_reason": "",
     "attempts": 1
+  },
+  "cc24d9c4df8a1bde": {
+    "hint": "Hey there! You've got the basic math down perfectly, but we need to think about what happens as $n$ gets larger. \n\nIf you trace your code for `fib(5)`, how many times does your function end up recalculating `fib(2)`?",
+    "level": 1,
+    "guard_fired": false,
+    "guard_reason": "",
+    "attempts": 1
+  },
+  "9e07a67d213c9172": {
+    "hint": "Hey there! You've got a really clean start here, and it works great when there actually is a unique character. \n\nBut let's think about the edge cases. What does your function currently return if you pass it a string like `'aabb'`, where every single character repeats?",
+    "level": 1,
+    "guard_fired": false,
+    "guard_reason": "",
+    "attempts": 1
   }
 }
